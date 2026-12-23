@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "minEngineVersion": "1.26.70",
+  "authors": [
+    "BizCub"
+  ],
+  "githubRepository": "BizCub/0.5-hp-bedrock",
+  "curseforgeProjectId": null,
+  "dependencies": {
+    "@minecraft/server": "2.12.0"
+  },
+  "behavior": {
+    "uuid": "843f398e-dfd7-448e-8f84-9d4bd27fe630",
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "daef65fa-d536-49c3-92c0-e53f289bf830",
+        "entry": "scripts/main.js"
+      }
+    ]
+  }
+}
