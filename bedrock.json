@@ -1,11 +1,11 @@
 {
-  "version": "0.1",
+  "version": "1.0",
   "minEngineVersion": "1.26.70",
   "authors": [
     "BizCub"
   ],
   "githubRepository": "BizCub/0.5-hp-bedrock",
-  "curseforgeProjectId": null,
+  "curseforgeProjectId": 1920073,
   "dependencies": {
     "@minecraft/server": "2.12.0"
   },
